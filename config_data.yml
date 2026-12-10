@@ -68,8 +68,8 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    source: raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/data/Exe6.xml
-    dsd: raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/datastructure.xml
+    source: https://raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/data/Exe6.xml
+    dsd: https://raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
       REF_AREA|STP: ''
     drop_dimensions:
