@@ -84,7 +84,7 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     'ER_PTD_FRHWTR': ABAS3.5.2
+     ER_PTD_FRHWTR: ABAS3.5.2
 
 
 #  the indicator configuration files for each indicator
